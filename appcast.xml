@@ -3,10 +3,10 @@
   <channel>
     <title>Setu</title>
     <item>
-      <title>Setu 0.1.18</title>
-      <pubDate>Fri, 20 Nov 2026 17:16:30 GMT</pubDate>
-      <sparkle:version>84</sparkle:version>
-      <sparkle:shortVersionString>0.1.18</sparkle:shortVersionString>
+      <title>Setu 0.1.19</title>
+      <pubDate>Mon, 23 Nov 2026 00:40:10 GMT</pubDate>
+      <sparkle:version>99</sparkle:version>
+      <sparkle:shortVersionString>0.1.19</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section h3 { margin: 0 0 2px; font-size: 1.05em; }
@@ -17,7 +17,15 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 .sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
 .sparkle-installed-version ~ section { display: none; }
 </style>
-<section data-sparkle-version="84" data-v="0.1.18"><h3>v0.1.18<span class="tag">설치할 버전</span><small>2026-11-21</small></h3>
+<section data-sparkle-version="99" data-v="0.1.19"><h3>v0.1.19<span class="tag">설치할 버전</span><small>2026-11-23</small></h3>
+<ul>
+<li>설정에 「로그」 탭을 새로 둠(앱 공통 로그 표준). 로그 넷을 따로 저장: 앱(켤 때 · 끌 때 · 오류 · 경고, 20 MB) · 업데이트(확인 · 결과 · 통신 문제 · 설치, 5 MB) · 설정 변경(바꾼 값 ‘전 → 후’, 5 MB) · NAS 연결(연결 확인 · 마운트 결과 · 끊김 · 꺼냄 · 다시 시도, 20 MB)</li>
+<li>로그마다 켜기 · 끄기 스위치와 「모두 켜기」 · 「모두 끄기」, 크기(지금 / 한도 · 파일 수)와 막대, 「지우기…」. 로그마다 파일 5개를 돌려 써 한도를 넘지 않음</li>
+<li>「로그 내보내기…」: 모든 로그와 지난 파일 · 앱 버전과 macOS 정보(info.txt)를 zip 하나(<code>Setu-logs-날짜-시각.zip</code>, macOS 부가 파일 <code>._…</code> 없이)로. 「로그 초기화…」로 모두 지움</li>
+<li>켠 직후 자동 확인이 도는 동안 「업데이트 확인…」을 누르면 아무 일도 없던 문제를 고침: 자동 확인이 끝나면 그 결과를 업데이트 로그에 「확인(직접) · 1분 안에 확인한 결과 그대로 — …」로 남기고 업데이트 창을 띄움</li>
+<li>로그 위치 <code>~/Library/Logs/Setu</code>. 비밀번호 · 키체인 값 · NAS 사용자 이름은 남기지 않음(계정은 「계정 있음 / 손님」만)</li>
+</ul></section>
+<section data-sparkle-version="84" data-v="0.1.18"><h3>v0.1.18<small>2026-11-21</small></h3>
 <ul>
 <li>같은 NAS 의 공유 여러 개를 동시에 연결하면 하나만 붙고 나머지가 「지난 연결 요청이 macOS 안에서 끝나지 않았습니다」로 멈추던 문제를 고침. 같은 NAS 주소로는 한 번에 하나씩 차례로 연결</li>
 </ul></section>
@@ -114,7 +122,7 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 <li>설정 › 알림: Prahari 가 읽는 상태 파일(~/Library/Application Support/Setu/status.json)</li>
 <li>앱 안 업데이트 · 정보 · 설정 화면은 다른 맥 앱과 같은 모양</li>
 </ul></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/setu-releases/main/releases/Setu-0.1.18.zip" length="2403954" type="application/octet-stream" sparkle:edSignature="I8fIZ4R/+N173wM8oSAQ6GhAhKIWH4/t12Yy0A84gsP/47SYktjotimk7L91pD9f2eg5+mXzGLzuYm/THPaLAQ=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/setu-releases/main/releases/Setu-0.1.19.zip" length="2585140" type="application/octet-stream" sparkle:edSignature="HxgcdS4uLh9w1ebYAKvw8RD8LLFsLC5XtCO9wzJVLs7nolaJji48gXmMT5r+MesE4Uk++yVHf5iluP//LdWmAw=="/>
     </item>
   </channel>
 </rss>
