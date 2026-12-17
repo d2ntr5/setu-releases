@@ -3,10 +3,10 @@
   <channel>
     <title>Setu</title>
     <item>
-      <title>Setu 0.1.20</title>
-      <pubDate>Mon, 07 Dec 2026 15:06:02 GMT</pubDate>
-      <sparkle:version>110</sparkle:version>
-      <sparkle:shortVersionString>0.1.20</sparkle:shortVersionString>
+      <title>Setu 0.1.21</title>
+      <pubDate>Thu, 17 Dec 2026 12:38:07 GMT</pubDate>
+      <sparkle:version>114</sparkle:version>
+      <sparkle:shortVersionString>0.1.21</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section h3 { margin: 0 0 2px; font-size: 1.05em; }
@@ -17,7 +17,11 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 .sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
 .sparkle-installed-version ~ section { display: none; }
 </style>
-<section data-sparkle-version="110" data-v="0.1.20"><h3>v0.1.20<span class="tag">설치할 버전</span><small>2026-12-08</small></h3>
+<section data-sparkle-version="114" data-v="0.1.21"><h3>v0.1.21<span class="tag">설치할 버전</span><small>2026-12-17</small></h3>
+<ul>
+<li>앱을 두 번째 켤 때부터 자동 업데이트 확인이 저절로 꺼지던 문제를 고침. 꺼져 있던 자동 확인은 이 버전에서 한 번 다시 켜짐(직접 껐던 경우도 한 번은 켜지며, 그 뒤 설정 › 업데이트에서 끄면 꺼진 채로 유지)</li>
+</ul></section>
+<section data-sparkle-version="110" data-v="0.1.20"><h3>v0.1.20<small>2026-12-08</small></h3>
 <ul>
 <li>설정 › NAS 의 「NAS 추가」 · 「NAS 편집」 창을 끌어 옮길 수 있음(제목 · 이름표 · 빈 곳을 끌기). 공유 폴더 목록이나 시험 결과가 나와 창이 커져도 옮긴 자리에 그대로</li>
 <li>설정 › NAS 의 「빼기」 단추와 확인 창 문구를 「제거」로 바꿈</li>
@@ -128,7 +132,7 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 <li>설정 › 알림: Prahari 가 읽는 상태 파일(~/Library/Application Support/Setu/status.json)</li>
 <li>앱 안 업데이트 · 정보 · 설정 화면은 다른 맥 앱과 같은 모양</li>
 </ul></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/setu-releases/main/releases/Setu-0.1.20.zip" length="2611808" type="application/octet-stream" sparkle:edSignature="aAIW9sS8EhMITDRb/C2FQEWhoz4auMOWs8kCgvMZ2jo6Co22JL1lbkAOTtS/oxbrTRG96cj1SOij3bpivowZDA=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/setu-releases/main/releases/Setu-0.1.21.zip" length="2614027" type="application/octet-stream" sparkle:edSignature="uuDnn0ALk7YxGoVutnT+98MDSMSIMtvhZWxrYLxwmFP7QkPjgSsFFutAm5N59bRiDi17N99zHTSz5Htdu0qBDg=="/>
     </item>
   </channel>
 </rss>
